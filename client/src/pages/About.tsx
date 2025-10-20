@@ -87,16 +87,16 @@ export default function About() {
       <section className="py-20 md:py-32">
         <div className="container max-w-3xl">
           <h2 className="text-3xl font-bold mb-12 text-center">
-            لماذا تختار شركتنا؟
+            {t('about.why.title')}
           </h2>
 
           <div className="space-y-6">
             {[
-              'منتجات عالية الجودة مصنوعة بأعلى معايير الصناعة',
-              'فريق متخصص ومحترف في خدمة العملاء',
-              'ضمان شامل وسياسة استرجاع مرضية',
-              'ابتكار مستمر وتطوير دائم للمنتجات',
-              'أسعار تنافسية وقيمة ممتازة مقابل المال',
+              t('about.why.item1'),
+              t('about.why.item2'),
+              t('about.why.item3'),
+              t('about.why.item4'),
+              t('about.why.item5'),
             ].map((item, index) => (
               <div key={index} className="flex gap-4 items-start">
                 <CheckCircle2 className="w-6 h-6 text-primary flex-shrink-0 mt-1" />

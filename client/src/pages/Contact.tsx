@@ -46,7 +46,7 @@ export default function Contact() {
     {
       icon: MapPin,
       label: t('contact.info.address'),
-      value: 'الرياض، المملكة العربية السعودية',
+      value: t('footer.location'),
       href: '#',
     },
   ];
@@ -104,7 +104,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
-                    placeholder="أحمد محمد"
+                    placeholder={t('contact.form.name.placeholder')}
                   />
                 </div>
 
@@ -134,7 +134,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
-                    placeholder="+966 50 000 0000"
+                    placeholder={t('contact.form.phone.placeholder')}
                   />
                 </div>
 
@@ -149,7 +149,7 @@ export default function Contact() {
                     required
                     rows={5}
                     className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary resize-none"
-                    placeholder="اكتب رسالتك هنا..."
+                    placeholder={t('contact.form.message.placeholder')}
                   />
                 </div>
 
@@ -165,7 +165,7 @@ export default function Contact() {
                         {t('contact.form.success')}
                       </p>
                       <p className="text-sm text-green-700 mt-1">
-                        سيتم الرد عليك في أقرب وقت ممكن
+                        {t('contact.form.successDetails')}
                       </p>
                     </div>
                   </div>
@@ -179,7 +179,7 @@ export default function Contact() {
       {/* Map Section (Optional) */}
       <section className="py-20 md:py-32 bg-muted/50">
         <div className="container">
-          <h2 className="text-3xl font-bold text-center mb-12">موقعنا</h2>
+          <h2 className="text-3xl font-bold text-center mb-12">{t('contact.map.title')}</h2>
           <div className="w-full h-96 rounded-2xl overflow-hidden shadow-lg">
             <iframe
               width="100%"

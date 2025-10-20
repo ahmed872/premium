@@ -15,12 +15,12 @@ export default function Product() {
   ];
 
   const specs = [
-    { label: 'الوزن', value: '250 جرام' },
-    { label: 'الأبعاد', value: '15 × 10 × 5 سم' },
-    { label: 'البطارية', value: '48 ساعة' },
-    { label: 'الاتصال', value: 'Bluetooth 5.0' },
-    { label: 'المواد', value: 'معادن وبلاستيك عالي الجودة' },
-    { label: 'الضمان', value: 'سنتان' },
+    { label: t('product.specs.weight'), value: t('product.specs.weight.value') },
+    { label: t('product.specs.dimensions'), value: t('product.specs.dimensions.value') },
+    { label: t('product.specs.battery'), value: t('product.specs.battery.value') },
+    { label: t('product.specs.connectivity'), value: t('product.specs.connectivity.value') },
+    { label: t('product.specs.materials'), value: t('product.specs.materials.value') },
+    { label: t('product.specs.warrantyYears'), value: t('product.specs.warrantyYears.value') },
   ];
 
   return (
@@ -56,7 +56,7 @@ export default function Product() {
               <div>
                 <h2 className="text-3xl font-bold mb-4">{t('product.description')}</h2>
                 <p className="text-lg text-muted-foreground leading-relaxed">
-                  منتج ثوري يجمع بين التصميم الحديث والأداء العالي. تم تطويره بعناية فائقة لتلبية احتياجات العملاء الأكثر تطلباً. يتميز بجودة عالية وموثوقية استثنائية.
+                  {t('product.longDescription')}
                 </p>
               </div>
 
@@ -105,24 +105,24 @@ export default function Product() {
       {/* Quality Assurance */}
       <section className="py-20 md:py-32">
         <div className="container max-w-3xl">
-          <h2 className="text-3xl font-bold mb-8 text-center">ضمان الجودة</h2>
+          <h2 className="text-3xl font-bold mb-8 text-center">{t('product.qa.title')}</h2>
           <div className="space-y-6">
             <Card className="p-8">
-              <h3 className="text-xl font-semibold mb-3">✓ اختبار صارم</h3>
+              <h3 className="text-xl font-semibold mb-3">{t('product.qa.test.title')}</h3>
               <p className="text-muted-foreground">
-                يخضع كل منتج لاختبارات صارمة ومتعددة المراحل للتأكد من الجودة والأداء
+                {t('product.qa.test.text')}
               </p>
             </Card>
             <Card className="p-8">
-              <h3 className="text-xl font-semibold mb-3">✓ مواد عالية الجودة</h3>
+              <h3 className="text-xl font-semibold mb-3">{t('product.qa.materials.title')}</h3>
               <p className="text-muted-foreground">
-                نستخدم أفضل المواد المتاحة في السوق لضمان المتانة والموثوقية
+                {t('product.qa.materials.text')}
               </p>
             </Card>
             <Card className="p-8">
-              <h3 className="text-xl font-semibold mb-3">✓ دعم ما بعد البيع</h3>
+              <h3 className="text-xl font-semibold mb-3">{t('product.qa.support.title')}</h3>
               <p className="text-muted-foreground">
-                فريق دعم متخصص متاح للإجابة على جميع استفساراتك وحل أي مشاكل
+                {t('product.qa.support.text')}
               </p>
             </Card>
           </div>

@@ -47,7 +47,7 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="font-bold mb-6 text-foreground">روابط سريعة</h4>
+            <h4 className="font-bold mb-6 text-foreground">{t('footer.quickLinks')}</h4>
             <ul className="space-y-3">
               <li>
                 <Link href="/">
@@ -75,7 +75,7 @@ export default function Footer() {
 
           {/* Support */}
           <div>
-            <h4 className="font-bold mb-6 text-foreground">الدعم</h4>
+            <h4 className="font-bold mb-6 text-foreground">{t('footer.support')}</h4>
             <ul className="space-y-3">
               <li>
                 <Link href="/warranty">
@@ -106,12 +106,12 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h4 className="font-bold mb-6 text-foreground">تواصل معنا</h4>
+            <h4 className="font-bold mb-6 text-foreground">{t('footer.contactUs')}</h4>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-sm font-medium">البريد الإلكتروني</div>
+                  <div className="text-sm font-medium">{t('footer.email')}</div>
                   <a href="mailto:info@premium.com" className="text-sm text-muted-foreground hover:text-primary transition-colors">
                     info@premium.com
                   </a>
@@ -120,7 +120,7 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-sm font-medium">الهاتف</div>
+                  <div className="text-sm font-medium">{t('footer.phone')}</div>
                   <a href="tel:+966501234567" className="text-sm text-muted-foreground hover:text-primary transition-colors">
                     +966 50 123 4567
                   </a>
@@ -129,10 +129,8 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
                 <div>
-                  <div className="text-sm font-medium">العنوان</div>
-                  <p className="text-sm text-muted-foreground">
-                    الرياض، المملكة العربية السعودية
-                  </p>
+                  <div className="text-sm font-medium">{t('footer.address')}</div>
+                  <p className="text-sm text-muted-foreground">{t('footer.location')}</p>
                 </div>
               </li>
             </ul>
@@ -146,7 +144,7 @@ export default function Footer() {
               © {currentYear} Premium. {t('footer.rights')}
             </p>
             <p className="text-sm text-muted-foreground">
-              صُنع بـ <span className="text-red-500">❤️</span> في المملكة العربية السعودية
+              {t('footer.madeWith')} <span className="text-red-500">❤️</span> {t('footer.in')}
             </p>
           </div>
         </div>

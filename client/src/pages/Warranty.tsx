@@ -63,7 +63,7 @@ export default function Warranty() {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
-                      placeholder="مثال: SN123456789"
+                      placeholder={t('warranty.form.serial.placeholder')}
                     />
                   </div>
 
@@ -93,7 +93,7 @@ export default function Warranty() {
                       onChange={handleChange}
                       required
                       className="w-full px-4 py-2 border border-border rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
-                      placeholder="+966 50 000 0000"
+                      placeholder={t('warranty.form.phone.placeholder')}
                     />
                   </div>
 
@@ -123,7 +123,7 @@ export default function Warranty() {
                           {t('warranty.form.success')}
                         </p>
                         <p className="text-sm text-green-700 mt-1">
-                          سيتم إرسال تفاصيل الضمان إلى بريدك الإلكتروني قريباً
+                          {t('warranty.form.successDetails')}
                         </p>
                       </div>
                     </div>
@@ -142,13 +142,13 @@ export default function Warranty() {
               </div>
 
               <Card className="p-6 bg-primary/5 border-primary/20">
-                <h3 className="font-semibold mb-4">ماذا يغطي الضمان؟</h3>
+                <h3 className="font-semibold mb-4">{t('warranty.coverage.what')}</h3>
                 <ul className="space-y-3">
                   {[
-                    'العيوب الصناعية والتصنيعية',
-                    'أعطال المكونات الداخلية',
-                    'مشاكل الأداء والوظائف',
-                    'الإصلاح أو الاستبدال المجاني',
+                    t('warranty.coverage.item1'),
+                    t('warranty.coverage.item2'),
+                    t('warranty.coverage.item3'),
+                    t('warranty.coverage.item4'),
                   ].map((item, index) => (
                     <li key={index} className="flex gap-3 items-start">
                       <CheckCircle2 className="w-5 h-5 text-primary flex-shrink-0 mt-0.5" />
@@ -159,12 +159,12 @@ export default function Warranty() {
               </Card>
 
               <Card className="p-6 bg-amber-50 border-amber-200">
-                <h3 className="font-semibold mb-4 text-amber-900">ما لا يغطيه الضمان؟</h3>
+                <h3 className="font-semibold mb-4 text-amber-900">{t('warranty.exclusions.title')}</h3>
                 <ul className="space-y-2 text-sm text-amber-800">
-                  <li>• الأضرار الناتجة عن الاستخدام الخاطئ</li>
-                  <li>• الأضرار الناتجة عن الماء أو الرطوبة</li>
-                  <li>• التآكل الطبيعي والاستهلاك العادي</li>
-                  <li>• الأضرار الناتجة عن عدم اتباع التعليمات</li>
+                  <li>• {t('warranty.exclusions.item1')}</li>
+                  <li>• {t('warranty.exclusions.item2')}</li>
+                  <li>• {t('warranty.exclusions.item3')}</li>
+                  <li>• {t('warranty.exclusions.item4')}</li>
                 </ul>
               </Card>
             </div>
@@ -175,28 +175,28 @@ export default function Warranty() {
       {/* Process Section */}
       <section className="py-20 md:py-32 bg-muted/50">
         <div className="container max-w-3xl">
-          <h2 className="text-3xl font-bold text-center mb-12">خطوات تفعيل الضمان</h2>
+          <h2 className="text-3xl font-bold text-center mb-12">{t('warranty.process.title')}</h2>
           <div className="space-y-6">
             {[
               {
                 step: 1,
-                title: 'ملء النموذج',
-                description: 'قم بملء نموذج التسجيل ببيانات المنتج الصحيحة',
+                title: t('warranty.process.step1.title'),
+                description: t('warranty.process.step1.desc'),
               },
               {
                 step: 2,
-                title: 'التحقق',
-                description: 'سيتم التحقق من بيانات المنتج والشراء',
+                title: t('warranty.process.step2.title'),
+                description: t('warranty.process.step2.desc'),
               },
               {
                 step: 3,
-                title: 'التفعيل',
-                description: 'سيتم تفعيل الضمان وإرسال شهادة الضمان إليك',
+                title: t('warranty.process.step3.title'),
+                description: t('warranty.process.step3.desc'),
               },
               {
                 step: 4,
-                title: 'الدعم',
-                description: 'يمكنك التواصل معنا في حالة أي مشاكل أو استفسارات',
+                title: t('warranty.process.step4.title'),
+                description: t('warranty.process.step4.desc'),
               },
             ].map((item) => (
               <div key={item.step} className="flex gap-6 items-start">
